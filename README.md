@@ -2,8 +2,6 @@
 
 Embedded systems engineer focused on real-time firmware, signal processing and automated hardware testing.
 
-The line under my title is my name, the way a chip sends it over UART: 8 data bits, no parity, one stop bit. The line of my project works the same way and says STATION.
-
 ![Smart Environment Station, my own project: firmware that measures temperature, humidity, pressure, light, sound and acceleration, finds a failed I²C sensor within seconds and keeps running, has 13 unit tests, and runs from one C++ code base on the ESP32 with cloud and on the Arduino Uno without](GitHub_Station.png)
 
 ## Skills
