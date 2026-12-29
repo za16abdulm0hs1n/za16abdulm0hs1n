@@ -18,7 +18,7 @@ Embedded systems engineer focused on real-time firmware, signal processing and a
 
 **Firmware:** C, C++, FreeRTOS, bare metal, ARM Cortex-M, ESP32<br>
 **Signals:** FMCW radar, FFT, CFAR, digital filters, tracking, Python, OpenCV<br>
-**Interfaces:** I²C, SPI, UART, CAN, USB, MQTT, HTTP<br>
+**Interfaces:** CAN, SPI, I²C, UART, MQTT, HTTP<br>
 **Test:** LabVIEW, NI TestStand, NI hardware, relays, unit tests, Git, CMake, GDB
 
 I am currently learning embedded Linux and embedded security.
