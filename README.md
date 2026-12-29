@@ -1,19 +1,21 @@
-![Zaid Abdulmohsin, Embedded Systems Engineer](header.svg)
+![Zaid Abdulmohsin, Embedded Systems Engineer, R&D](GitHub_Header.png)
 
-Embedded systems engineer specialising in real-time firmware, sensor signal processing and automated hardware testing. My work covers the full signal path, from sensor integration and device drivers to detection algorithms and system verification.
+Embedded systems engineer focused on real-time firmware, signal processing and automated hardware testing.
 
-## Technical skills
+The line under my title is my name, the way a chip sends it over UART: 8 data bits, no parity, one stop bit. The line of my project works the same way and says STATION.
 
-![Technical skills: firmware, signal processing and data, interfaces and protocols, test automation and tooling](skills.svg)
+![Smart Environment Station, my own project: firmware that measures temperature, humidity, pressure, light, sound and acceleration, finds a failed I²C sensor within seconds and keeps running, has 13 unit tests, and runs from one C++ code base on the ESP32 with cloud and on the Arduino Uno without](GitHub_Station.png)
 
-Currently expanding into embedded Linux and on-device machine learning.
+## Skills
 
-## Selected project
+**Firmware:** C, C++, FreeRTOS, bare metal, ARM Cortex-M, ESP32<br>
+**Signals:** FMCW radar, FFT, CFAR, digital filters, tracking, Python, OpenCV<br>
+**Interfaces:** I²C, SPI, UART, CAN, USB, MQTT, HTTP<br>
+**Test:** LabVIEW, NI TestStand, NI hardware, relays, unit tests, Git, CMake, GDB
 
-![Smart Environment Station](station-card.svg)
-
-An independent project: modular C++ firmware that acquires, displays and transmits environmental data. A single code base targets both the ESP32 and the Arduino Uno.
+I am currently learning embedded Linux and embedded security.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/zaidabdulmohsin) · Arabic (native) · German (C1) · English (fluent)
+[LinkedIn](https://www.linkedin.com/in/zaidabdulmohsin)<br>
+Arabic (native), German (C1), English (fluent)
